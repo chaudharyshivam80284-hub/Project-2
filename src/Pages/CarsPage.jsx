@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 
-import Breadcrum from '../Components/Breadcrum'
+import Breadcrum from "../Components/Breadcrum";
 import CarCard from '../Components/CarCard'
 
 import { getCar } from "../Redux/ActionCreator/CarActionCreator"

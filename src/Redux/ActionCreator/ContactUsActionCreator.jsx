@@ -1,5 +1,4 @@
 import { CREATE_CONTACT_US, DELETE_CONTACT_US, GET_CONTACT_US, UPDATE_CONTACT_US } from "../Constant"
-
 export function createContactUs(data) {
     return {
         type: CREATE_CONTACT_US,
